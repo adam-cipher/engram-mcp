@@ -1,0 +1,25 @@
+{
+  "name": "engram-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Engram — persistent memory API for AI agents. Store, retrieve, score, and detect drift.",
+  "type": "module",
+  "bin": {
+    "engram-mcp": "./index.mjs"
+  },
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mcp", "memory", "ai-agent", "persistent-memory", "engram", "retrieval", "drift-detection"],
+  "author": "Adam Cipher <adam@b13solutions.com>",
+  "license": "MIT",
+  "homepage": "https://engram.cipherbuilds.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cipherbuilds/engram-mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0"
+  }
+}
